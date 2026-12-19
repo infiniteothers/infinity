@@ -1,0 +1,16 @@
+name: Report a problem
+description: Give a reproducible, non-sensitive example.
+body:
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Revision, environment and steps to reproduce
+      description: Use fictional data. Report security concerns privately.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and observed results
+    validations:
+      required: true

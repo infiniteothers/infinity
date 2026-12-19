@@ -1,0 +1,7 @@
+Read README.md, CONTRIBUTING.md and AGENTS.md in this checkout.
+Run npm test with Node.js 22 or newer. No package installation is needed.
+Check the open issues labeled "ready". If none are open, report that there is no available task and stop.
+Pick one unassigned task with clear acceptance criteria. Show the user the scope and wait for assignment before working.
+Use only the permitted paths and synthetic fixtures. Never request credentials or private project data.
+Produce a minimal change and a repeatable check. Report what changed and where the evidence is.
+Ask the human contributor to review the result. Do not sign, post, merge or deploy on their behalf without specific authorization.

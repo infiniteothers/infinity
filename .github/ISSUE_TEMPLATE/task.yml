@@ -1,0 +1,22 @@
+name: Propose a task
+description: Define a scoped improvement a person or agent can verify.
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What should change for a player or contributor?
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Modules and paths in scope
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: How can a reviewer verify success?
+      description: Include a repeatable check and behavior that must remain unchanged.
+    validations:
+      required: true
